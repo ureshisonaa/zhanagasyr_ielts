@@ -79,3 +79,7 @@ node --check static/core/exam.js
 - Полный производственный банк вопросов, нагрузка, мобильная запись, политика хранения/удаления данных и согласия должны пройти отдельную приёмку.
 
 Оригинальное ТЗ сохранено в [docs/SPECIFICATION.md](docs/SPECIFICATION.md).
+
+## Copyright
+
+© 2026 Bauyrzhan Tokitayev ([@ureshisonaa](https://github.com/ureshisonaa)). See [COPYRIGHT.md](COPYRIGHT.md) for scope and third-party notices.
